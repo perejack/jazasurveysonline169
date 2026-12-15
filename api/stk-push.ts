@@ -2,8 +2,8 @@
 // Compatible with Vercel Node runtime (ESM & CommonJS)
 
 const SWIFTPAY_BASE_URL = process.env.SWIFTPAY_BASE_URL || 'https://swiftpayfinancial.fly.dev';
-const SWIFTPAY_API_KEY = process.env.SWIFTPAY_API_KEY || 'sp_3b034286-6f16-4640-ad39-a3baea734dd8';
-const SWIFTPAY_TILL_ID = process.env.SWIFTPAY_TILL_ID || 'b04de468-47e7-4c7a-b0af-ab61758cdff2';
+const SWIFTPAY_API_KEY = process.env.SWIFTPAY_API_KEY || 'sp_7e56cb8e-fa5c-47e8-a3bc-ced92791141e';
+const SWIFTPAY_TILL_ID = process.env.SWIFTPAY_TILL_ID || '56f67a97-f8e0-4e10-88a3-61964a5c4d87';
 
 export default async function handler(req: any, res: any) {
   // Enable CORS
